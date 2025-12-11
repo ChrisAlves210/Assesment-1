@@ -1,0 +1,3 @@
+aman,1234,Andy Allman,1000
+bking,abcd,Ben King,250.5
+jdoe,pass,Jane Doe,50
